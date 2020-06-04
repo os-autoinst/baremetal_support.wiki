@@ -1,9 +1,11 @@
 # Running
 If you are on openSUSE Leap or Tumbleweed, things are easy for you. 
 You can simply do the following: 
-`zypper ar `https://download.opensuse.org/repositories/home:/MMoese:/baremetal_support/openSUSE_Leap_15.1/home:MMoese:baremetal_support.repo
+```
+zypper ar https://download.opensuse.org/repositories/home:/MMoese:/baremetal_support/openSUSE_Leap_15.1/home:MMoese:baremetal_support.repo
 zypper ref
-zypper in baremetal_support`
+zypper in baremetal_support
+```
 
 
 Prior to doing anyting. some preparation is needed:
