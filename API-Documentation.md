@@ -21,7 +21,7 @@ All parameters in this documentation are surrounded by <>.
       Returned in the body as locked or unlocked
 
 # Job-ID related API
-## v1/latest_job/<arch>/<distri>/<flavor>//
+## /v1/latest_job/<arch>/<distri>/<flavor>//
   GET retrieve the latest jobid from the connected openQA-instance in the request body. All variables are 
       mandatory here. Example:
       _v1/latest_job/x86_64/sle/Online/15-SP2/create_hdd_minimal_base+sdk_
